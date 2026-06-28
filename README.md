@@ -14,8 +14,3 @@ Projeto desenvolvido para estudo de algoritmos de busca e otimização de dados.
 
 ## 🔧 Tecnologias
 - Python
-
-## 📌 Próximos passos
-- Implementar busca binária
-- Melhorar performance
-- Adicionar estrutura com árvores
